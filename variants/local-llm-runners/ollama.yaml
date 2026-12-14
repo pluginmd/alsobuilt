@@ -9,7 +9,7 @@ license: MIT
 stage: Prod
 stack: Go + C++ + llama.cpp
 region: US
-stars: 190101
+stars: 190232
 traits:
   - local-first
   - cli

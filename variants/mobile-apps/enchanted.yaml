@@ -10,7 +10,7 @@ model: Local LLM
 license: Apache-2
 stage: Prod
 stack: Swift + SwiftUI
-stars: 6030
+stars: 6031
 traits:
   - mobile
   - self-hosted
