@@ -9,7 +9,7 @@ license: MIT
 stage: Prod
 stack: C++ + Metal + CoreML
 region: BG
-stars: 56184
+stars: 56141
 traits:
   - local-first
   - voice

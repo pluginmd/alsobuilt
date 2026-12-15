@@ -9,7 +9,7 @@ license: MIT
 stage: Prod
 stack: TypeScript + Playwright
 region: US
-stars: 26327
+stars: 26335
 traits:
   - browser
   - typescript
