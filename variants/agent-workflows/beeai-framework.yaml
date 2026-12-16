@@ -9,7 +9,7 @@ license: Apache-2
 stage: Beta
 stack: Python + TypeScript
 region: Global
-stars: 3465
+stars: 3466
 traits:
   - multi-agent
   - python

@@ -9,7 +9,7 @@ license: Source
 stage: Prod
 stack: Python + Next.js + Docker
 region: Global
-stars: 163123
+stars: 163155
 traits:
   - self-hosted
   - multi-agent
