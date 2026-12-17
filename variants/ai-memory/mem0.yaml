@@ -9,7 +9,7 @@ license: Apache-2
 stage: Prod
 stack: Python + TypeScript + Qdrant
 region: US
-stars: 70577
+stars: 70615
 traits:
   - multi-agent
   - python

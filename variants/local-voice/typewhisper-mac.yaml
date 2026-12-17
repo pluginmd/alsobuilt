@@ -9,7 +9,7 @@ license: GPL-3
 stage: Beta
 stack: Swift + macOS + Whisper
 region: Global
-stars: 1988
+stars: 1989
 traits:
   - voice
   - local-first

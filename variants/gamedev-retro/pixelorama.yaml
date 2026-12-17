@@ -9,7 +9,7 @@ license: MIT
 stage: Prod
 stack: GDScript + Godot
 region: Global
-stars: 11438
+stars: 11448
 traits:
   - gamedev
   - local-first
