@@ -9,7 +9,7 @@ license: AGPL
 stage: Prod
 stack: Python + Playwright + Vision LLMs
 region: US
-stars: 23703
+stars: 23715
 traits:
   - browser
   - python
