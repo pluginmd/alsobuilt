@@ -9,7 +9,7 @@ license: MIT
 stage: Prod
 stack: Python + Docker
 region: US
-stars: 21006
+stars: 21004
 traits:
   - cli
   - python

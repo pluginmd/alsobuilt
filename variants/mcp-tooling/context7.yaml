@@ -9,7 +9,7 @@ license: MIT
 stage: Prod
 stack: TypeScript + Node.js
 region: US
-stars: 66590
+stars: 66657
 traits:
   - mcp
   - typescript
