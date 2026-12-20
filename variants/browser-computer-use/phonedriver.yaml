@@ -9,7 +9,7 @@ license: AGPL
 stage: Proto
 stack: Rust + ADB + MCP
 region: Global
-stars: 495
+stars: 497
 traits:
   - mobile
   - mcp

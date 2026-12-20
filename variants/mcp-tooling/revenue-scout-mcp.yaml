@@ -10,3 +10,4 @@ stage: Prod
 stack: Streamable HTTP + OAuth
 traits:
   - mcp
+stars: 0
