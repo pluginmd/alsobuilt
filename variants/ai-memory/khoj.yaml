@@ -9,7 +9,7 @@ license: AGPL
 stage: Prod
 stack: Python + Django + Postgres
 region: Global
-stars: 38501
+stars: 38512
 traits:
   - local-first
   - markdown
