@@ -9,7 +9,7 @@ license: MIT
 stage: Prod
 stack: Python
 region: US
-stars: 62096
+stars: 62131
 traits:
   - multi-agent
   - python
