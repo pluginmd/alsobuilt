@@ -12,7 +12,7 @@ lesson: >-
   drift.
 stack: Python
 region: US
-stars: 22367
+stars: 22364
 traits:
   - python
   - rag

@@ -9,7 +9,7 @@ license: MIT
 stage: Proto
 stack: Rust + GraphRAG
 region: Global
-stars: 545
+stars: 547
 traits:
   - rust
   - local-first

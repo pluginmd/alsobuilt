@@ -9,7 +9,7 @@ license: Apache-2
 stage: Prod
 stack: TypeScript + VS Code + MCP
 region: US
-stars: 72292
+stars: 72312
 traits:
   - mcp
   - browser
